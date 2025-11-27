@@ -27,12 +27,12 @@
 
 ### **Popup Dashboard**
 <p align="center">
-<img src="\assetes\Settings-Preview.png" width="460">
+<img src="https://raw.githubusercontent.com/haxhim/Browser-Extension-Cyber-Bullying-Detector/refs/heads/main/latest%20plugin(ver3)/project%20extension/assetes/Extension-Preview.png" width="460">
 </p>
 
 ### **Options Page**
 <p align="center">
-<img src="\assetes\Extension-Preview.png" width="460">
+<img src="https://raw.githubusercontent.com/haxhim/Browser-Extension-Cyber-Bullying-Detector/refs/heads/main/latest%20plugin(ver3)/project%20extension/assetes/Settings-Preview.png" width="460">
 </p>
 
 </details>

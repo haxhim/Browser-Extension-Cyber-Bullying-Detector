@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Cyberbullying Protector — Settings</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body{font-family:system-ui,Segoe UI,Roboto,Arial;padding:20px;max-width:760px;margin:auto}
+    h1{font-size:18px}
+    .row{display:flex;flex-direction:column;gap:6px;margin:12px 0}
+    input{padding:10px;border:1px solid #e2e8f0;border-radius:8px;font:inherit}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .btn{padding:10px 12px;border:1px solid #e2e8f0;border-radius:8px;background:#3269ff;color:#fff;cursor:pointer}
+  </style>
+</head>
+<body>
+  <h1>Settings</h1>
+
+  <h2>Child Info</h2>
+  <div class="grid">
+    <label>Child Name <input id="childName" placeholder="Child Name" /></label>
+    <label>Parent ID <input id="parentId" placeholder="Parent / Guardian ID" /></label>
+    <label>School ID <input id="schoolId" placeholder="School ID" /></label>
+  </div>
+
+  <h2>Account</h2>
+  <div class="grid">
+    <label>Name <input id="accName" /></label>
+    <label>Role <input id="accRole" /></label>
+    <label>Email <input id="accEmail" /></label>
+  </div>
+
+  <div style="margin-top:16px">
+    <button id="save" class="btn">Save</button>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Cyberbullying Protector</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="brand">
+    <div class="logo" aria-hidden="true"></div>
+    <h1>Cyberbullying Protector</h1>
+  </header>
+
+  <main class="wrap">
+    <!-- Detection Status -->
+    <section class="card">
+      <h2>Detection Status</h2>
+      <div class="detection-status">
+        <div class="status-indicator" id="statusIndicator">
+          <div class="status-dot" id="statusDot"></div>
+          <span id="statusText">Scanning...</span>
+        </div>
+        <div class="detection-stats">
+          <div class="stat-item">
+            <span class="stat-label">Current Page:</span>
+            <span class="stat-value" id="currentPageDetections">0</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Today:</span>
+            <span class="stat-value" id="todayDetections">0</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Words:</span>
+            <span class="stat-value" id="wordCount">-</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Actions -->
+    <section class="card">
+      <div class="actions">
+        <button id="btnDashboard" class="btn primary">Open Dashboard</button>
+        <button id="btnForm" class="btn">Open Report Form</button>
+      </div>
+
+      <div class="actions secondary">
+        <button id="btnAccount" class="btn ghost">Account Details</button>
+        <button id="btnSettings" class="btn ghost">Settings</button>
+      </div>
+    </section>
+
+    <!-- Recent Detections -->
+    <section class="card" id="recentDetections">
+      <h2>Recent Detections</h2>
+      <div class="detections-list" id="detectionsList">
+        <div class="no-detections">No recent detections</div>
+      </div>
+      <div class="actions">
+        <button id="btnClearDetections" class="btn ghost">Clear All</button>
+        <button id="btnRefreshDetections" class="btn ghost">Refresh</button>
+        <button id="btnTestWebhook" class="btn ghost">Test Webhook</button>
+        <button id="btnRefreshWords" class="btn ghost">Update Words</button>
+      </div>
+    </section>
+
+    <!-- Account -->
+    <section class="card" id="accountCard">
+      <h2>Account / Child Info</h2>
+      <div class="kv"><span>Name:</span><strong id="accName">-</strong></div>
+      <div class="kv"><span>Role:</span><strong id="accRole">-</strong></div>
+      <div class="kv"><span>Email:</span><strong id="accEmail">-</strong></div>
+
+      <br>
+
+      <div class="kv"><span>Child Name:</span><strong id="childName">-</strong></div>
+      <div class="kv"><span>Parent ID:</span><strong id="parentId">-</strong></div>
+      <div class="kv"><span>School ID:</span><strong id="schoolId">-</strong></div>
+
+      <!-- Child info form -->
+   
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

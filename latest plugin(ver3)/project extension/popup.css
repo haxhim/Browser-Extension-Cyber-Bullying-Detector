@@ -1,0 +1,95 @@
+:root{
+  --bg:#f7f9fc; --panel:#fff; --muted:#eef2f7; --text:#0f172a; --sub:#475569;
+  --accent:#3269ff; --border:#e2e8f0; --shadow:0 10px 30px rgba(2,6,23,.08);
+}
+*{box-sizing:border-box} html,body{margin:0}
+body{
+  min-width:360px; max-width:420px; max-height:600px; overflow:auto;
+  font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial;
+  color:var(--text); background:var(--bg); padding-bottom:10px;
+}
+
+/* Brand */
+.brand{display:flex;gap:10px;align-items:center;padding:10px 14px}
+.logo{width:22px;height:22px;border-radius:6px;background:linear-gradient(135deg,#6aa6ff,#2c58f0)}
+.brand h1{font-size:14px;margin:0;font-weight:700}
+
+/* Layout */
+.wrap{display:grid;gap:12px;padding:0 12px}
+.card{
+  background:var(--panel); border:1px solid var(--border);
+  border-radius:16px; box-shadow:var(--shadow); padding:14px;
+}
+h2{font-size:14px;margin:4px 0 10px}
+
+/* Tabs */
+.tabs{display:flex;gap:8px}
+.tab{
+  flex:1; padding:8px 10px; background:#fff; border:1px solid var(--border);
+  border-radius:999px; cursor:pointer; font-size:12px;
+}
+.tab.active{background:var(--accent);color:#fff;border-color:transparent}
+
+/* Stats pills */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
+.pill{background:var(--muted);border:1px solid var(--border);border-radius:12px;padding:8px;text-align:center}
+.kpi{font-weight:700;font-size:16px}
+.label{font-size:11px;color:var(--sub)}
+
+/* Chart */
+.chart{display:flex;align-items:flex-end;gap:10px;height:120px;padding:8px;border-top:1px solid var(--border);border-bottom:1px solid var(--border);margin:8px 0}
+.bar{flex:1;background:var(--accent);border-radius:8px 8px 0 0;height:20%}
+
+/* Buttons */
+.btn{padding:8px 12px;border:1px solid var(--border);border-radius:10px;background:#fff;cursor:pointer}
+.btn.primary{background:var(--accent);border-color:transparent;color:#fff}
+.btn.ghost{background:var(--muted)}
+.btn.full{width:100%}
+.actions{display:flex;gap:10px;margin-top:6px}
+.actions.secondary .btn{flex:1}
+
+/* Form */
+.row{display:flex;flex-direction:column;gap:6px;margin:8px 0}
+select, textarea{
+  width:100%; padding:10px; border:1px solid var(--border); border-radius:10px; font:inherit; background:#fff;
+}
+.hint{font-size:11px;color:var(--sub)}
+
+/* Account */
+.kv{display:flex;justify-content:space-between;margin:4px 0}
+.kv span{color:var(--sub)}
+
+/* Detection Status */
+.detection-status{margin:8px 0}
+.status-indicator{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.status-dot{width:8px;height:8px;border-radius:50%;background:#10b981;animation:pulse 2s infinite}
+.status-dot.scanning{background:#3b82f6}
+.status-dot.error{background:#ef4444}
+.status-dot.disabled{background:#6b7280}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.5}}
+.detection-stats{display:flex;justify-content:space-between;gap:12px}
+.stat-item{display:flex;flex-direction:column;align-items:center;flex:1}
+.stat-label{font-size:11px;color:var(--sub);margin-bottom:2px}
+.stat-value{font-weight:700;font-size:14px;color:var(--accent)}
+
+/* Recent Detections */
+.detections-list{max-height:120px;overflow-y:auto;margin:8px 0}
+.detection-item{
+  display:flex;align-items:center;gap:8px;padding:6px 8px;margin:4px 0;
+  background:var(--muted);border-radius:8px;border-left:3px solid var(--accent)
+}
+.detection-item.high{border-left-color:#ef4444}
+.detection-item.medium{border-left-color:#f59e0b}
+.detection-item.low{border-left-color:#10b981}
+.detection-content{flex:1;min-width:0}
+.detection-text{font-size:11px;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.detection-meta{font-size:10px;color:var(--sub);margin-top:2px}
+.detection-words{font-size:10px;color:var(--accent);font-weight:600}
+.no-detections{text-align:center;color:var(--sub);font-size:12px;padding:16px;font-style:italic}
+
+/* Toast */
+.toast{
+  position:fixed; bottom:12px; left:50%; transform:translateX(-50%) translateY(8px);
+  background:#111827;color:#fff;padding:10px 12px;border-radius:10px;opacity:0;transition:.2s;z-index:99
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}

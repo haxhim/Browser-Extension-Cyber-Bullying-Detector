@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Cyberbullying Protector",
+  "version": "3.2.0",
+  "description": "Popup dashboard for quick bullying-report stats and submissions with real-time toxic content detection.",
+  "icons": {
+    "128": "assetes/CyberBullyingPreventor.png"
+  },
+  "action": {
+    "default_title": "Cyberbullying Protector",
+    "default_popup": "popup.html",
+    "default_icon": "assetes/CyberBullyingPreventor.png"
+  },
+
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": [
+    "http://127.0.0.1:5500/*",
+    "https://your-domain.example/*",
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "options_page": "options.html",
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}

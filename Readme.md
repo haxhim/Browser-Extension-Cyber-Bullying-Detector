@@ -115,7 +115,11 @@ c:\Users\User\Download\latest plugin(ver3)\project extension\
 ---
 
 ## ⚙️ Configuration Guide
-
+n8n setup :
+```n8n
+const webhookUrl ={change to n8n url webhook}
+```
+!!You need to change to recive the input from the plugin
 ### 🔸 Bad Words API Source  
 File: `content.js`
 
